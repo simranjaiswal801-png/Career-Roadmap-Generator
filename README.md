@@ -1,16 +1,136 @@
-# React + Vite
+# CareerMap - Career Roadmap Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+CareerMap is a modern web application that helps students and professionals explore different career paths through structured learning roadmaps. Users can track their progress, mark completed topics, view achievements, and access curated learning resources.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application provides a visually appealing dashboard with progress tracking, career analytics, and personalized learning paths.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+* Multiple Career Roadmaps
+* Progress Tracking System
+* Achievement Dashboard
+* Learning Resources & YouTube Links
+* User Authentication (Login & Signup)
+* Responsive Design
+* Modern UI with Tailwind CSS
+* Career Analytics Dashboard
+* Local Storage Data Persistence
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Technologies Used
+
+* React.js
+* Vite
+* Tailwind CSS
+* React Router DOM
+* JavaScript (ES6+)
+
+---
+
+## Installation & Setup
+
+### Clone Repository
+
+git clone https://github.com/your-username/career-roadmap-generator.git
+
+### Navigate to Project
+
+cd career-roadmap-generator
+
+### Install Dependencies
+
+npm install
+
+### Start Development Server
+
+npm run dev
+
+### Build Production Version
+
+npm run build
+
+---
+
+## Project Structure
+
+src/
+│
+├── components/
+│ ├── Navbar.jsx
+│ └── CareerCard.jsx
+│
+├── pages/
+│ ├── Home.jsx
+│ ├── Roadmap.jsx
+│ ├── Progress.jsx
+│ ├── Login.jsx
+│ └── Signup.jsx
+│
+├── data/
+│ ├── careers.js
+│ └── roadmapData.js
+│
+├── App.jsx
+└── main.jsx
+
+---
+
+## How It Works
+
+1. User selects a career path.
+2. A detailed roadmap is displayed.
+3. User marks completed topics.
+4. Progress is automatically calculated.
+5. Data is saved using Local Storage.
+6. Dashboard displays overall progress and achievements.
+
+---
+
+## Technical Requirements Implemented
+
+✔ React Components
+
+✔ React Router Navigation
+
+✔ State Management using useState
+
+✔ Data Persistence using Local Storage
+
+✔ Responsive UI Design
+
+✔ Dynamic Progress Tracking
+
+✔ Authentication Pages
+
+✔ Professional Dashboard
+
+---
+
+## Live Demo
+https://career-roadmap-generator-eight.vercel.app/
+
+---
+
+## Future Enhancements
+
+* Backend Integration
+* Database Support
+* User Profiles
+* Dark Mode
+* AI Career Recommendations
+* Certificate Generation
+
+---
+
+## Author
+
+Simran Jaiswal
+
+Final Year B.Tech (CSE - Data Science)
+
+CareerMap Project 2026
